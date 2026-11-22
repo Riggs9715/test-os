@@ -21,14 +21,12 @@ modules:
     repos:
       files:
         - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
-      copr:
-        - atim/starship
     install:
       packages:
         - umbriel-nightly
-        - micro
-        - starship
         - alacritty
+        - noctalia
+        - noctalia-greeter
     remove:
       packages:
         # example: removing firefox (in favor of the flatpak)
