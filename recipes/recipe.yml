@@ -21,12 +21,14 @@ modules:
     repos:
       files:
         - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
+      nonfree: negativo17
     install:
       packages:
         - umbriel-nightly
         - alacritty
         - noctalia
         - noctalia-greeter
+        - steam
     remove:
       packages:
         # example: removing firefox (in favor of the flatpak)
@@ -39,7 +41,7 @@ modules:
       - notify: true # Send notification after install/uninstall is finished (true/false)
         scope: user
         # If no repo information is specified, Flathub will be used by default
-        install: # system flatpaks we want all users to have and not remove
+        install:
           - org.mozilla.firefox
 
   - type: signing # this sets up the proper policy & signing files for signed images to work fully
